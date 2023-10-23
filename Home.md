@@ -1,4 +1,4 @@
-# Nuxt & Sanity
+# Plantswap | Framework & headless CMS
 
 - 📚 | [Opdracht]()
 
