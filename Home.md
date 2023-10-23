@@ -1,5 +1,13 @@
 # Nuxt & Sanity
 
-* 📚 | [Opdracht]()
+- 📚 | [Opdracht]()
 
-* 💡 | [Analyse]()
+- 🔎 | [Analyseren]()
+
+- ✏  | [Ontwerpen]()
+
+- ⚒️ | [Bouwen]()
+
+- 📥 | [Integreren]()
+
+- 🧩 | [Testen]()
