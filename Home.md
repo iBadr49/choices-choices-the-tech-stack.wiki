@@ -11,3 +11,8 @@
 - 📥 | [Integreren]()
 
 - 🧩 | [Testen]()
+
+
+***
+
+- [Code design review]()
