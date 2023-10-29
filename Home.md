@@ -1,16 +1,16 @@
 # Plantswap | Framework & headless CMS
 
-- 📚 | [Opdracht]()
+- 📚 | [Opdracht](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/1.-Opdracht)
 
-- 🔎 | [Analyseren]()
+- 🔎 | [Analyseren](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/2.-Analyse)
 
-- ✏  | [Ontwerpen]()
+- ✏  | [Ontwerpen](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/3.-Ontwerpen)
 
-- ⚒️ | [Bouwen]()
+- ⚒️ | [Bouwen](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/4.-Bouwen)
 
-- 📥 | [Integreren]()
+- 📥 | [Integreren](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/5.-Integreren)
 
-- 🧩 | [Testen]()
+- 🧩 | [Testen](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/6.-Testen)
 
 
 ***
