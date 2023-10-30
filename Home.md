@@ -16,3 +16,4 @@
 ***
 
 - [Code design reviews](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/Code-design-reviews)
+- [Mijn ervaring](https://github.com/iBadr49/choices-choices-the-tech-stack/wiki/Mijn-Ervaring)
