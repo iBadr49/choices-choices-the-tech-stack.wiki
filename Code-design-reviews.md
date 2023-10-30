@@ -9,6 +9,7 @@ Later zat ik weer in een groep met andere studiegenoten die ook voor `nuxt.js` a
 ***
 
 # Feedback
+## 1
 
 Tijdens deze review had ik ook feedback gekregen van mijn medestudenten ivar en marco, en ik had zeker ook wat feedback gegeven en ik liet ook zien hoe je een schema kan maken aangezien ik al een tutorial had gevolgd en een beetje wist hoe het in elkaar zit, ik had ook een tip van marco gekregen en hij heeft mij ook geholpen met het installeren van een devtool die een shortcut is voor veel dingen zie hieronder : 
 
@@ -16,9 +17,13 @@ Tijdens deze review had ik ook feedback gekregen van mijn medestudenten ivar en 
 
 
 
+***
+
+## 2
+Ik had ook mijn studiegenoot Sander wat feedback, hulp kan je ook noemen gegeven tijdens het bouwen van onze websites aangezien wij het zelfde framework en CMS hebben, we hadden een video call gemaakt en probeerde hem te helpen met het fetchen van data uit zijn  sanity database, het is helaas niet gelukt misschien omdat hij een andere map structuur heeft? geen idee maar ik ben wel zeker dat ik een goede schema en de fetch code correct zijn die ik aan hem heb gegeven en uitgelegd, bij mij werkt het btw, helemaal vergeten we probeerde de koppeling opnieuw proberen en dat heeft hij op een andere manier gedaan dat ik daarom had ik daar hem ook mee geholpen dus met het koppelen en dat hebben gedaan met de command `nmp nuxi init`, zoals te zien om de screenshot hieronder:
 
 
-
+<img width="1440" alt="Scherm­afbeelding 2023-10-27 om 20 08 11" src="https://github.com/iBadr49/choices-choices-the-tech-stack/assets/112857932/02220a85-fe97-411e-aaf7-1f375f8316a2">
 
 
 
